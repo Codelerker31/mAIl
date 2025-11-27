@@ -1,0 +1,5 @@
+{
+  "name": "mAIl",
+  "description": "An AI-powered email assistant that summarizes, prioritizes, and suggests replies for your Gmail, featuring specific Honeycomb and Coffee themes.",
+  "requestFramePermissions": []
+}
